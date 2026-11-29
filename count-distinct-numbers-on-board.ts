@@ -1,1 +1,3 @@
-const distinctIntegers = (n: number) => n - 1 || 1;
+function distinctIntegers(n: number): number {
+  return n - 1 || 1;
+}
