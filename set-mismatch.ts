@@ -18,3 +18,5 @@ function findErrorNums(nums: number[]): number[] {
     }
   }
 }
+
+findErrorNums([1, 2, 2, 4]); // [2,3]
